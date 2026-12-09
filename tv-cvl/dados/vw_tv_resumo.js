@@ -1,1 +1,1 @@
-(window.__painel=window.__painel||{})["vw_tv_resumo"]={"colunas":["nu_ano","tp_coordenacao","qt_viagens","qt_viajantes","qt_emissoes","qt_destinos","vl_viajante","vl_servicos","qt_em_andamento","qt_previstas"],"linhas":[[2026,"CVL",315,174,309,36,559950.0,927860.18,20,8]]};
+(window.__painel=window.__painel||{})["vw_tv_resumo"]={"colunas":["nu_ano","tp_coordenacao","qt_viagens","qt_viajantes","qt_emissoes","qt_destinos","vl_viajante","vl_servicos","qt_em_andamento","qt_previstas"],"linhas":[[2026,"CVL",319,174,313,36,596195.0,935275.41,0,0]]};
